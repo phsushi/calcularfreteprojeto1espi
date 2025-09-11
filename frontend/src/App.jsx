@@ -1,10 +1,10 @@
-import CalcularFrete from "./components/CalcularFrete"
+import CalcFrete from "./components/CalcularFrete"
 
 
 function App() {
   return(
     <>
-        <CalcularFrete/>
+        <CalcFrete/>
     </>
   )
   
